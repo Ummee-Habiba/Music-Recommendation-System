@@ -132,13 +132,12 @@ Here are some previews of AMUSIC in action:
 
 ## 👨‍💻 Contributors
 
-- **Wasif Sohail** - Developer & AI Engineer
+- **Ummee Habiba** - Developer & AI Engineer
 
 📬 Want to contribute? Fork this project and submit a PR! 🚀
-
-🔗 **Connect with me on LinkedIn:** [Wasif Sohail](https://www.linkedin.com/in/wasif-sohail-4381602b4)
 
 ---
 
 🎵 **Enjoy discovering new music with AMUSIC!** 🎵
+
 
